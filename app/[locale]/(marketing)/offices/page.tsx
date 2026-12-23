@@ -22,7 +22,7 @@ export default async function OfficesPage({ params }: { params: Promise<{ locale
       <PageHero
         eyebrow="OUR OFFICES"
         title={<span className="uppercase">OUR OFFICES</span>}
-        sub="AME Marketing operates across four locations in Asia, with the head office based in Hanoi, Viet Nam."
+        sub={`AME Marketing operates across ${offices.length} locations in Asia, Europe and North America, with the head office based in Hanoi, Viet Nam.`}
       />
 
       <section className="pb-24">
@@ -41,15 +41,29 @@ export default async function OfficesPage({ params }: { params: Promise<{ locale
                   )}
                 </div>
                 <h2 className="font-display text-2xl mt-5 uppercase">{o.city[loc]}</h2>
-                <p className="mt-2 text-[15px] text-ink-2 flex-1">{o.address[loc]}</p>
-                <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${o.mapsQuery}`}
-                  target="_blank"
-                  rel="noopener"
-                  className="link-arrow mt-5 text-ink uppercase text-sm"
-                >
-                  OPEN IN MAPS <ArrowUpRight size={14} />
-                </a>
+                {o.address && <p className="mt-2 text-[15px] text-ink-2">{o.address[loc]}</p>}
+                <div className="mt-auto pt-5 flex flex-wrap gap-x-6 gap-y-2">
+                  {o.mapsQuery && (
+                    <a
+                      href={`https://www.google.com/maps/search/?api=1&query=${o.mapsQuery}`}
+                      target="_blank"
+                      rel="noopener"
+                      className="link-arrow text-ink uppercase text-sm"
+                    >
+                      OPEN IN MAPS <ArrowUpRight size={14} />
+                    </a>
+                  )}
+                  {o.facebook && (
+                    <a
+                      href={`https://www.facebook.com/${o.facebook}`}
+                      target="_blank"
+                      rel="noopener"
+                      className="link-arrow text-ink uppercase text-sm"
+                    >
+                      FANPAGE <ArrowUpRight size={14} />
+                    </a>
+                  )}
+                </div>
               </article>
             </Reveal>
           ))}

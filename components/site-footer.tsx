@@ -15,6 +15,7 @@ export function SiteFooter() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
   const loc = useLocale() as OfficeLocale;
+  const headOffice = offices.find((o) => o.isHeadOffice);
   const fe = useTranslations("footerExtra");
 
   const aux: { label: string; href: string }[] = fe.raw("aux") as never;
@@ -45,7 +46,7 @@ export function SiteFooter() {
               <p className="font-semibold tracking-[0.16em] uppercase text-white/55 text-xs">
                 HEAD OFFICE
               </p>
-              <p>{offices[0].address[loc]}</p>
+              <p>{headOffice?.address?.[loc]}</p>
               <p>
                 <a href={CONTACT.whatsappUrl} target="_blank" rel="noopener" className="hover:text-peach">
                   {CONTACT.phoneDisplay} (WHATSAPP)

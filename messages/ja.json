@@ -47,7 +47,7 @@
     },
     "offices": {
       "title": "拠点一覧 | AME Marketing",
-      "description": "AME Marketingの本社(ハノイ)とダナン、ホーチミン、東京の各拠点。"
+      "description": "AME Marketingの本社(ハノイ)とハイフォン、クアンビン、ダナン、ダクラック、ホーチミン、カントー、東京、韓国、ドイツ、フランス、カナダ、アメリカの各拠点。"
     },
     "serviceDetailSuffix": "AME サービス",
     "caseDetailSuffix": "AME ケーススタディ"
@@ -616,7 +616,8 @@
       }
     ],
     "officesEyebrow": "拠点",
-    "officesTitle": "四つの都市に拠点。",
+    "officesTitle": "AMEのオフィスと拠点。",
+    "officesAllCta": "すべての拠点を見る",
     "offices": [
       {
         "city": "ハノイ",

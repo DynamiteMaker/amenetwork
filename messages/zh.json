@@ -47,7 +47,7 @@
     },
     "offices": {
       "title": "办公室一览 | AME Marketing",
-      "description": "AME Marketing 河内总部以及岘港、胡志明市、东京分支机构。"
+      "description": "AME Marketing 河内总部以及海防、广平、岘港、得乐、胡志明市、芹苴、东京、韩国、德国、法国、加拿大、美国分支机构。"
     },
     "serviceDetailSuffix": "AME 服务",
     "caseDetailSuffix": "AME 案例"
@@ -616,7 +616,8 @@
       }
     ],
     "officesEyebrow": "办公室",
-    "officesTitle": "四座城市的足迹。",
+    "officesTitle": "AME 的办公室与分支机构。",
+    "officesAllCta": "查看所有办公室",
     "offices": [
       {
         "city": "河内",

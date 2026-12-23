@@ -6,10 +6,14 @@ export type Office = {
   id: string;
   city: LocalizedText;
   label: "HEAD OFFICE" | "BRANCH";
-  address: LocalizedText;
-  country: "Viet Nam" | "Japan";
+  /** Street address; omitted for a location that is reached through its fanpage only. */
+  address?: LocalizedText;
+  country: "Viet Nam" | "Japan" | "Korea" | "Germany" | "France" | "Canada" | "United States";
   isHeadOffice?: boolean;
-  mapsQuery: string;
+  /** Google Maps search query for `address`. */
+  mapsQuery?: string;
+  /** Facebook username of the official fanpage. */
+  facebook?: string;
 };
 
 export const offices: Office[] = [
@@ -26,6 +30,21 @@ export const offices: Office[] = [
     country: "Viet Nam",
     isHeadOffice: true,
     mapsQuery: "Gemek+Tower+1+An+Khanh+Hanoi",
+    facebook: "ame.hanoi.vn",
+  },
+  {
+    id: "haiphong",
+    city: { vi: "HẢI PHÒNG", en: "HAI PHONG", ja: "ハイフォン", zh: "海防" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amehaiphong",
+  },
+  {
+    id: "quangbinh",
+    city: { vi: "QUẢNG BÌNH", en: "QUANG BINH", ja: "クアンビン", zh: "广平" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amequangbinh",
   },
   {
     id: "danang",
@@ -41,6 +60,13 @@ export const offices: Office[] = [
     mapsQuery: "132+Xuan+Thuy+Cam+Le+Da+Nang",
   },
   {
+    id: "daklak",
+    city: { vi: "ĐẮK LẮK", en: "DAK LAK", ja: "ダクラック", zh: "得乐" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amedaklak",
+  },
+  {
     id: "hcm",
     city: { vi: "TP. HCM", en: "HO CHI MINH CITY", ja: "ホーチミン", zh: "胡志明市" },
     label: "BRANCH",
@@ -52,6 +78,14 @@ export const offices: Office[] = [
     },
     country: "Viet Nam",
     mapsQuery: "67+Ban+Co+Ward+District+3+Ho+Chi+Minh+City",
+    facebook: "ametphochiminh",
+  },
+  {
+    id: "cantho",
+    city: { vi: "CẦN THƠ", en: "CAN THO", ja: "カントー", zh: "芹苴" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amecantho",
   },
   {
     id: "tokyo",
@@ -65,6 +99,42 @@ export const offices: Office[] = [
     },
     country: "Japan",
     mapsQuery: "2-10-3+Minami-Ikebukuro+Toshima-ku+Tokyo",
+    facebook: "amemarketingjapan",
+  },
+  {
+    id: "korea",
+    city: { vi: "HÀN QUỐC", en: "KOREA", ja: "韓国", zh: "韩国" },
+    label: "BRANCH",
+    country: "Korea",
+    facebook: "amemarketingkorea",
+  },
+  {
+    id: "germany",
+    city: { vi: "ĐỨC", en: "GERMANY", ja: "ドイツ", zh: "德国" },
+    label: "BRANCH",
+    country: "Germany",
+    facebook: "ame.germany.global",
+  },
+  {
+    id: "france",
+    city: { vi: "PHÁP", en: "FRANCE", ja: "フランス", zh: "法国" },
+    label: "BRANCH",
+    country: "France",
+    facebook: "amemarketingfrance",
+  },
+  {
+    id: "canada",
+    city: { vi: "CANADA", en: "CANADA", ja: "カナダ", zh: "加拿大" },
+    label: "BRANCH",
+    country: "Canada",
+    facebook: "amemarketingcanada",
+  },
+  {
+    id: "us",
+    city: { vi: "HOA KỲ", en: "UNITED STATES", ja: "アメリカ", zh: "美国" },
+    label: "BRANCH",
+    country: "United States",
+    facebook: "ame.us.global",
   },
 ];
 
