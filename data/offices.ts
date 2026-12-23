@@ -33,20 +33,6 @@ export const offices: Office[] = [
     facebook: "ame.hanoi.vn",
   },
   {
-    id: "haiphong",
-    city: { vi: "HẢI PHÒNG", en: "HAI PHONG", ja: "ハイフォン", zh: "海防" },
-    label: "BRANCH",
-    country: "Viet Nam",
-    facebook: "amehaiphong",
-  },
-  {
-    id: "quangbinh",
-    city: { vi: "QUẢNG BÌNH", en: "QUANG BINH", ja: "クアンビン", zh: "广平" },
-    label: "BRANCH",
-    country: "Viet Nam",
-    facebook: "amequangbinh",
-  },
-  {
     id: "danang",
     city: { vi: "ĐÀ NẴNG", en: "DANANG", ja: "ダナン", zh: "岘港" },
     label: "BRANCH",
@@ -58,13 +44,6 @@ export const offices: Office[] = [
     },
     country: "Viet Nam",
     mapsQuery: "132+Xuan+Thuy+Cam+Le+Da+Nang",
-  },
-  {
-    id: "daklak",
-    city: { vi: "ĐẮK LẮK", en: "DAK LAK", ja: "ダクラック", zh: "得乐" },
-    label: "BRANCH",
-    country: "Viet Nam",
-    facebook: "amedaklak",
   },
   {
     id: "hcm",
@@ -81,13 +60,6 @@ export const offices: Office[] = [
     facebook: "ametphochiminh",
   },
   {
-    id: "cantho",
-    city: { vi: "CẦN THƠ", en: "CAN THO", ja: "カントー", zh: "芹苴" },
-    label: "BRANCH",
-    country: "Viet Nam",
-    facebook: "amecantho",
-  },
-  {
     id: "tokyo",
     city: { vi: "TOKYO", en: "TOKYO", ja: "東京", zh: "东京" },
     label: "BRANCH",
@@ -100,6 +72,34 @@ export const offices: Office[] = [
     country: "Japan",
     mapsQuery: "2-10-3+Minami-Ikebukuro+Toshima-ku+Tokyo",
     facebook: "amemarketingjapan",
+  },
+  {
+    id: "haiphong",
+    city: { vi: "HẢI PHÒNG", en: "HAI PHONG", ja: "ハイフォン", zh: "海防" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amehaiphong",
+  },
+  {
+    id: "quangbinh",
+    city: { vi: "QUẢNG BÌNH", en: "QUANG BINH", ja: "クアンビン", zh: "广平" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amequangbinh",
+  },
+  {
+    id: "daklak",
+    city: { vi: "ĐẮK LẮK", en: "DAK LAK", ja: "ダクラック", zh: "得乐" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amedaklak",
+  },
+  {
+    id: "cantho",
+    city: { vi: "CẦN THƠ", en: "CAN THO", ja: "カントー", zh: "芹苴" },
+    label: "BRANCH",
+    country: "Viet Nam",
+    facebook: "amecantho",
   },
   {
     id: "korea",
