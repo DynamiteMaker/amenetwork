@@ -1,10 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import { setRequestLocale } from "next-intl/server";
-import { MapPin, Compass, Gem, Handshake, Rocket } from "lucide-react";
+import { MapPin, Compass, Gem, Handshake, Rocket, ArrowUpRight } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
 import { CTABand } from "@/components/cta-band";
 import { Reveal } from "@/components/reveal";
 import { cn } from "@/lib/utils";
+import { Link } from "@/i18n/routing";
 
 const valueIcons = [Compass, Gem, Handshake, Rocket];
 const valueTones = ["brand", "peach", "lilac", "champagne"] as const;
@@ -133,6 +134,9 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
               </Reveal>
             ))}
           </div>
+          <Link href="/offices" className="link-arrow mt-10 text-ink uppercase text-sm">
+            {t("officesAllCta")} <ArrowUpRight size={14} />
+          </Link>
         </div>
       </section>
 
